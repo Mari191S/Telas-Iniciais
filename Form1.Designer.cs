@@ -42,6 +42,7 @@
             this.btn_Botao_Jogar.TabIndex = 0;
             this.btn_Botao_Jogar.Text = "Jogar";
             this.btn_Botao_Jogar.UseVisualStyleBackColor = false;
+            this.btn_Botao_Jogar.Click += new System.EventHandler(this.btn_Botao_Jogar_Click);
             // 
             // Form1
             // 
